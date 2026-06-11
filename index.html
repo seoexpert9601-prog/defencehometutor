@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CLM Construction</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Montserrat,sans-serif;scroll-behavior:smooth}
+body{color:#111}
+header{position:fixed;top:0;width:100%;background:rgba(0,0,0,.9);padding:18px 8%;z-index:1000}
+nav{display:flex;justify-content:space-between;align-items:center}
+.logo{color:#fff;font-size:28px;font-weight:800}
+nav ul{display:flex;gap:25px;list-style:none}
+nav a{color:#fff;text-decoration:none}
+.hero{height:100vh;background:linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.65)),url('https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1600&q=80');background-size:cover;background-position:center;display:flex;align-items:center;padding:0 8%;color:#fff}
+.hero h1{font-size:68px;max-width:800px}
+.hero p{margin:20px 0;font-size:20px;max-width:700px}
+.btn{display:inline-block;background:#fff;color:#000;padding:15px 30px;text-decoration:none;font-weight:700}
+.section{padding:100px 8%}
+.dark{background:#111;color:#fff}
+.title{text-align:center;margin-bottom:50px}
+.title h2{font-size:48px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:25px}
+.card{padding:30px;border:1px solid #ddd;background:#fff}
+.dark .card{background:#1b1b1b;border-color:#333}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;text-align:center}
+.stats div{padding:30px;background:#000;color:#fff}
+.testimonial{background:#f4f4f4;padding:30px;border-left:5px solid #000}
+.contact-box{text-align:center}
+iframe{width:100%;height:450px;border:0}
+footer{background:#000;color:#fff;text-align:center;padding:30px}
+.sticky{position:fixed;bottom:20px;right:20px;background:#000;color:#fff;text-decoration:none;padding:15px 25px;border-radius:50px;font-weight:700}
+@media(max-width:768px){
+.hero h1{font-size:42px}
+nav ul{display:none}
+.stats{grid-template-columns:repeat(2,1fr)}
+}
+
+footer{background:#000;color:#fff;padding:80px 8% 20px;text-align:left}
+.footer-container{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:40px}
+.footer-col h3{margin-bottom:20px;font-size:22px}
+.footer-col p{line-height:1.8;color:#ccc}
+.footer-col ul{list-style:none;padding:0}
+.footer-col ul li{margin-bottom:12px}
+.footer-col ul li a{color:#ccc;text-decoration:none}
+.footer-btn{display:inline-block;margin-top:15px;padding:12px 25px;background:#fff;color:#000;text-decoration:none;font-weight:700;border-radius:5px}
+.footer-bottom{border-top:1px solid #222;margin-top:40px;padding-top:20px;text-align:center;color:#888}
+
+</style>
+</head>
+<body>
+
+<a class="sticky" href="tel:3199363819">Call Now</a>
+
+<header>
+<nav>
+<div class="logo">CLM Construction</div>
+<ul>
+<li><a href="#about">About</a></li>
+<li><a href="#services">Services</a></li>
+<li><a href="#testimonials">Testimonials</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+</header>
+
+<section class="hero">
+<div>
+<h1>Professional Roofing & General Construction Services</h1>
+<p>Reliable roofing, remodeling and construction solutions for residential and commercial properties.</p>
+<a class="btn" href="tel:3199363819">Get Free Estimate</a>
+</div>
+</section>
+
+<section class="section">
+<div class="stats">
+<div><h2>500+</h2><p>Projects</p></div>
+<div><h2>15+</h2><p>Years</p></div>
+<div><h2>100%</h2><p>Satisfaction</p></div>
+<div><h2>24/7</h2><p>Support</p></div>
+</div>
+</section>
+
+<section id="about" class="section">
+<div class="title"><h2>About Us</h2></div>
+<p style="max-width:900px;margin:auto;text-align:center;font-size:18px;line-height:1.8">
+CLM Construction provides dependable roofing and general construction services with a commitment to quality workmanship, durable materials and customer satisfaction. From roof repairs and replacements to remodeling and custom construction projects, we deliver results you can trust.
+</p>
+</section>
+
+<section class="section dark">
+<div class="title"><h2>Why Choose Us</h2></div>
+<div class="grid">
+<div class="card"><h3>Experienced Team</h3><p>Skilled professionals delivering quality results.</p></div>
+<div class="card"><h3>Quality Materials</h3><p>Built with trusted materials and workmanship.</p></div>
+<div class="card"><h3>Reliable Service</h3><p>Projects completed on time and on budget.</p></div>
+</div>
+</section>
+
+<section id="services" class="section">
+<div class="title"><h2>Our Services</h2></div>
+<div class="grid">
+<div class="card"><h3>Roof Installation</h3></div>
+<div class="card"><h3>Roof Repair</h3></div>
+<div class="card"><h3>Roof Replacement</h3></div>
+<div class="card"><h3>General Construction</h3></div>
+<div class="card"><h3>Remodeling</h3></div>
+<div class="card"><h3>Custom Projects</h3></div>
+</div>
+</section>
+
+<section class="section dark">
+<div class="title"><h2>How We Work</h2></div>
+<div class="stats">
+<div><h2>01</h2><p>Consultation</p></div>
+<div><h2>02</h2><p>Inspection</p></div>
+<div><h2>03</h2><p>Estimate</p></div>
+<div><h2>04</h2><p>Construction</p></div>
+</div>
+</section>
+
+<section id="testimonials" class="section">
+<div class="title"><h2>Testimonials</h2></div>
+<div class="grid">
+<div class="testimonial">“Excellent roofing work and professional service.”<br><br><strong>John D.</strong></div>
+<div class="testimonial">“Very satisfied with our project. Highly recommended.”<br><br><strong>Sarah M.</strong></div>
+<div class="testimonial">“Quality workmanship and fair pricing.”<br><br><strong>Michael T.</strong></div>
+</div>
+</section>
+
+<section id="contact" class="section dark">
+<div class="contact-box">
+<h2>Contact Us</h2><br>
+<p>(319) 936-3819</p><br>
+<p>5731 Derby Ave SW, Kalona, IA 52247</p>
+</div>
+</section>
+
+<section>
+<iframe src="https://maps.google.com/maps?q=5731%20Derby%20Ave%20SW,%20Kalona,%20IA%2052247&t=&z=13&ie=UTF8&iwloc=&output=embed"></iframe>
+</section>
+
+
+<footer>
+<div class="footer-container">
+
+<div class="footer-col">
+<h3>CLM Construction</h3>
+<p>Professional Roofing & General Construction Services you can trust. Delivering quality workmanship, reliable service and customer satisfaction throughout Iowa.</p>
+</div>
+
+<div class="footer-col">
+<h3>Quick Links</h3>
+<ul>
+<li><a href="#about">About Us</a></li>
+<li><a href="#services">Services</a></li>
+<li><a href="#testimonials">Testimonials</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</div>
+
+<div class="footer-col">
+<h3>Services</h3>
+<ul>
+<li>Roof Installation</li>
+<li>Roof Repair</li>
+<li>Roof Replacement</li>
+<li>General Construction</li>
+<li>Remodeling</li>
+</ul>
+</div>
+
+<div class="footer-col">
+<h3>Contact Info</h3>
+<p>📞 +92 307 4816551</p>
+<p>📍 Airport Road Lahore<br>DHA Lahore, Pakistan</p>
+<a href="tel:3199363819" class="footer-btn">Call Now</a>
+</div>
+
+</div>
+
+<div class="footer-bottom">
+© 2026 Defence Home Tutor. All Rights Reserved.
+</div>
+</footer>
+
+
+</body>
+</html>
